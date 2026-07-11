@@ -2,13 +2,13 @@
 
 Twist Events is a unique event attraction company specializing in a beautifully designed vintage-style telephone booth for recording heartfelt voice messages from guests. The brand centers around nostalgia, emotion, and creating a 'twist' in event memories — giving couples, families, and organizations a tangible, emotional audio keepsake. The tone is warm, creative, and personal, with a strong emphasis on the human connection and the magic of genuine spoken blessings. The two founders, Dorian and Rami, provide hands-on personal service from booking to pickup, and operate nationwide across Israel.
 
-Source: https://twist-events-6c160046.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הפכו כל אירוע לחוויה בלתי נשכחת עם טוויסט יצירתי — Twist Events
 
-URL: https://twist-events-6c160046.zappy5.app
+URL: https://example.com
 Description: מחפשים אטרקציה מקורית לאירועים שתשאיר את האורחים נרגשים? תא טלפון וינטג&#39; מעוצב להקלטת ברכות קוליות מרגשות – מזכרת אודיו אישית שתחמם את הלב. שירות אישי ופריסה ארצית.
 
 הפכו כל אירוע לחוויה בלתי נשכחת עם טוויסט יצירתי — Twist Events
@@ -511,7 +511,7 @@ Description: מחפשים אטרקציה מקורית לאירועים שתשא�
 
 ## מדיניות פרטיות
 
-URL: https://twist-events-6c160046.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -782,7 +782,7 @@ Twist Events ("החברה", "אנו", "שלנו") מחויבת להגן על פ�
 
 ## הצהרת נגישות
 
-URL: https://twist-events-6c160046.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1062,7 +1062,7 @@ Twist Events מחויבת להנגיש את השירותים לכלל הציבו
 
 ## תנאי שימוש
 
-URL: https://twist-events-6c160046.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1361,7 +1361,7 @@ Twist Events מספקת Event Entertainment & Attractions דרך האתר. הש�
 
 ## תודה רבה - Creative Twist Events
 
-URL: https://twist-events-6c160046.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה רבה על פנייתך לצוות Creative Twist Events. הודעתך התקבלה בהצלחה ונחזור אליך בהקדם האפשרי.
 
 תודה רבה - Creative Twist Events
