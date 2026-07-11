@@ -1,0 +1,71 @@
+# Twist Events — Generative Engine Optimization Map
+
+> Twist Events is a unique event attraction company specializing in a beautifully designed vintage-style telephone booth for recording heartfelt voice messages from guests. The brand centers around nostalgia, emotion, and creating a 'twist' in event memories — giving couples, families, and organizations a tangible, emotional audio keepsake. The tone is warm, creative, and personal, with a strong emphasis on the human connection and the magic of genuine spoken blessings. The two founders, Dorian and Rami, provide hands-on personal service from booking to pickup, and operate nationwide across Israel.
+
+---
+
+## Pages
+
+### בית
+https://twist-events-6c160046.zappy5.app
+מחפשים אטרקציה מקורית לאירועים שתשאיר את האורחים נרגשים? תא טלפון וינטג&#39; מעוצב להקלטת ברכות קוליות מרגשות – מזכרת אודיו אישית שתחמם את הלב. שירות אישי ופריסה ארצית.
+
+### תודה רבה - Creative Twist Events
+https://twist-events-6c160046.zappy5.app/thank-you
+תודה רבה על פנייתך לצוות Creative Twist Events. הודעתך התקבלה בהצלחה ונחזור אליך בהקדם האפשרי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://twist-events-6c160046.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://twist-events-6c160046.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://twist-events-6c160046.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://twist-events-6c160046.zappy5.app
+- Endpoint: https://twist-events-6c160046.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Twist Events
+Twist Events is a unique event attraction company specializing in a beautifully designed vintage-style telephone booth for recording heartfelt voice messages from guests. The brand centers around nostalgia, emotion, and creating a 'twist' in event memories — giving couples, families, and organizations a tangible, emotional audio keepsake. The tone is warm, creative, and personal, with a strong emphasis on the human connection and the magic of genuine spoken blessings. The two founders, Dorian and Rami, provide hands-on personal service from booking to pickup, and operate nationwide across Israel.
+
+## Target Audience
+- זוגות לפני חתונה, מפיקי אירועים, וארגונים המחפשים ערך מוסף לאירוע
+- מפיקי אירועים
+- זוגות לפני חתונה
+- מארגני אירועים עסקיים
+
+## Industry
+Event Entertainment & Attractions
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://twist-events-6c160046.zappy5.app/sitemap.xml
+- Robots: https://twist-events-6c160046.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://twist-events-6c160046.zappy5.app/llms-full.txt
